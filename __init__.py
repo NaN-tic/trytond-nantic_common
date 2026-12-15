@@ -7,6 +7,7 @@ from . import account
 from . import account_product
 from . import invoice
 from . import ir
+from . import line_names
 from . import opportunity
 from . import party
 from . import product
@@ -17,6 +18,9 @@ BaseCache.context_ignored_keys.add('smile')
 
 
 def register():
+    Pool.register_mixin(
+        line_names.LineNameMixin, line_names.UnnamedLine,
+        module='nantic_common')
     Pool.register(
         ir.Sequence,
         ir.SequenceStrict,
