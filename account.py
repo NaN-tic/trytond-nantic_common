@@ -118,8 +118,7 @@ class NanticAccountUpdate(ModelSQL):
 
                 root, = roots
 
-                session_id, _, _ = UpdateChart.create()
-                update_chart = UpdateChart(session_id)
+                update_chart = UpdateChart()
                 if hasattr(config, 'default_account_code_digits'):
                     update_chart.start.account_code_digits = (
                         config.default_account_code_digits)
