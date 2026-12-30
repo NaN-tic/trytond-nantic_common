@@ -17,3 +17,84 @@ msgstr "Identificador estranger sense validació"
 msgctxt "selection:ir.cron,method:"
 msgid "Update Account Template Records"
 msgstr "Actualitza els registres de la plantilla del compte"
+
+msgctxt "field:ir.execution.gate,critical_methods:"
+msgid "Critical Methods"
+msgstr "Mètodes crítics"
+
+msgctxt "field:ir.execution.gate,requested_at:"
+msgid "Update Requested At"
+msgstr "Data i hora de la sol·licitud d'actualització"
+
+msgctxt "field:ir.execution.gate,timeout:"
+msgid "Abandoned Queue Timeout (minutes)"
+msgstr "Temps d'espera per considerar la cua abandonada (minuts)"
+
+msgctxt "field:ir.execution.gate,token:"
+msgid "Update Token"
+msgstr "Testimoni d'actualització"
+
+msgctxt "field:ir.model.field,context:"
+msgid "Context"
+msgstr "Context"
+
+msgctxt "field:ir.model.field,domain:"
+msgid "Domain"
+msgstr "Domini"
+
+msgctxt "field:ir.model.field,has_setter:"
+msgid "Has Setter"
+msgstr "Té mètode d'escriptura"
+
+msgctxt "field:ir.model.field,invisible_state:"
+msgid "Invisible States"
+msgstr "Estats d'invisibilitat"
+
+msgctxt "field:ir.model.field,is_function:"
+msgid "Is Function"
+msgstr "És un camp de funció"
+
+msgctxt "field:ir.model.field,readonly_state:"
+msgid "Read Only States"
+msgstr "Estats de només lectura"
+
+msgctxt "field:ir.model.field,required_state:"
+msgid "Required States"
+msgstr "Estats en què és obligatori"
+
+msgctxt "field:ir.model.field,searcher:"
+msgid "Has Searcher"
+msgstr "Té mètode de cerca"
+
+msgctxt "field:ir.queue,instances:"
+msgid "Instances"
+msgstr "Instàncies"
+
+msgctxt "field:ir.queue,json:"
+msgid "JSON"
+msgstr "JSON"
+
+msgctxt "field:ir.queue,method:"
+msgid "Method"
+msgstr "Mètode"
+
+msgctxt "field:ir.queue,model:"
+msgid "Model"
+msgstr "Model"
+
+msgctxt "help:ir.execution.gate,critical_methods:"
+msgid ""
+"One model|method per line. Include the entry point executed by the queue or "
+"cron, including methods that send email indirectly."
+msgstr ""
+"Un model|mètode per línia. Inclou el punt d'entrada que executa la cua o la "
+"tasca programada, també en el cas dels mètodes que envien correus "
+"indirectament."
+
+msgctxt "model:ir.execution.gate,string:"
+msgid "Execution Gate"
+msgstr "Control d'execució"
+
+msgctxt "model:nantic.account.update,string:"
+msgid "Nantic Account Update"
+msgstr "Actualització del compte de NaN-tic"
