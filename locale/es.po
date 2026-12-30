@@ -17,3 +17,84 @@ msgstr "Identificador extranjero sin validación"
 msgctxt "selection:ir.cron,method:"
 msgid "Update Account Template Records"
 msgstr "Actualizar registros de plantillas de cuenta"
+
+msgctxt "field:ir.execution.gate,critical_methods:"
+msgid "Critical Methods"
+msgstr "Métodos críticos"
+
+msgctxt "field:ir.execution.gate,requested_at:"
+msgid "Update Requested At"
+msgstr "Fecha y hora de la solicitud de actualización"
+
+msgctxt "field:ir.execution.gate,timeout:"
+msgid "Abandoned Queue Timeout (minutes)"
+msgstr "Tiempo de espera para considerar abandonada la cola (minutos)"
+
+msgctxt "field:ir.execution.gate,token:"
+msgid "Update Token"
+msgstr "Token de actualización"
+
+msgctxt "field:ir.model.field,context:"
+msgid "Context"
+msgstr "Contexto"
+
+msgctxt "field:ir.model.field,domain:"
+msgid "Domain"
+msgstr "Dominio"
+
+msgctxt "field:ir.model.field,has_setter:"
+msgid "Has Setter"
+msgstr "Tiene método de escritura"
+
+msgctxt "field:ir.model.field,invisible_state:"
+msgid "Invisible States"
+msgstr "Estados de invisibilidad"
+
+msgctxt "field:ir.model.field,is_function:"
+msgid "Is Function"
+msgstr "Es un campo de función"
+
+msgctxt "field:ir.model.field,readonly_state:"
+msgid "Read Only States"
+msgstr "Estados de solo lectura"
+
+msgctxt "field:ir.model.field,required_state:"
+msgid "Required States"
+msgstr "Estados en los que es obligatorio"
+
+msgctxt "field:ir.model.field,searcher:"
+msgid "Has Searcher"
+msgstr "Tiene método de búsqueda"
+
+msgctxt "field:ir.queue,instances:"
+msgid "Instances"
+msgstr "Instancias"
+
+msgctxt "field:ir.queue,json:"
+msgid "JSON"
+msgstr "JSON"
+
+msgctxt "field:ir.queue,method:"
+msgid "Method"
+msgstr "Método"
+
+msgctxt "field:ir.queue,model:"
+msgid "Model"
+msgstr "Modelo"
+
+msgctxt "help:ir.execution.gate,critical_methods:"
+msgid ""
+"One model|method per line. Include the entry point executed by the queue or "
+"cron, including methods that send email indirectly."
+msgstr ""
+"Un modelo|método por línea. Incluya el punto de entrada que ejecuta la cola "
+"o la tarea programada, incluidos los métodos que envían correos "
+"indirectamente."
+
+msgctxt "model:ir.execution.gate,string:"
+msgid "Execution Gate"
+msgstr "Control de ejecución"
+
+msgctxt "model:nantic.account.update,string:"
+msgid "Nantic Account Update"
+msgstr "Actualización de la cuenta de NaN-tic"
